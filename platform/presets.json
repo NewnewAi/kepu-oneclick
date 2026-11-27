@@ -1,0 +1,578 @@
+{
+ "tabs": [
+  "比赛",
+  "原理",
+  "训练",
+  "作者"
+ ],
+ "brand": {
+  "text": "大犇牛",
+  "tag": "AI"
+ },
+ "presets": [
+  {
+   "id": "hero",
+   "name": "开场标题墙",
+   "group": "开场",
+   "desc": "3D 倾斜卡片墙 + 巨型标题，花括号里的字变浅紫。钩子第一秒用。",
+   "dur": 120,
+   "scene": {
+    "type": "hero",
+    "kicker": "2012 年 · 赢下一场 {AI 大赛} 的是",
+    "title": "{2} 块游戏显卡",
+    "atF": 16,
+    "wall": [
+     "gtx580",
+     "gtx580chip",
+     "alexnet",
+     "hinton"
+    ],
+    "tiles": [
+     "15.3%",
+     "GTX 580",
+     "ImageNet",
+     "AlexNet",
+     "2012",
+     "$499"
+    ]
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 120,
+     "text": "两块打游戏用的显卡"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "name": "章节大字",
+   "group": "章节",
+   "desc": "深色底一句提问 / 章节名，从 3D 倾角落定。",
+   "dur": 90,
+   "scene": {
+    "type": "title",
+    "kicker": "QUESTION 01",
+    "title": "游戏卡，{凭什么}？",
+    "blur": "gtx580chip",
+    "atF": 8
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 90,
+     "text": "一块游戏卡，凭什么？"
+    }
+   ]
+  },
+  {
+   "id": "photo-side",
+   "name": "左文右图",
+   "group": "图文",
+   "desc": "左：等宽小标签 + 巨型名字 + 两行粗体（第二行紫）+ 注释；右：大图卡。说到关键词时镜头推到标注。",
+   "dur": 150,
+   "scene": {
+    "type": "photo",
+    "tab": 3,
+    "img": "hinton",
+    "ratio": 0.62,
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "kicker": "AlexNet 论文作者之一",
+    "name": "Geoffrey Hinton",
+    "title": "导师 杰弗里·辛顿\n{2024 年诺贝尔物理学奖}",
+    "note": "右图：2024 诺贝尔讲座",
+    "atF": 6,
+    "caption": "Nobel Lectures 2024",
+    "marks": [
+     {
+      "type": "stamp",
+      "text": "诺贝尔奖",
+      "x": 0.7,
+      "y": 0.8,
+      "atF": 60
+     }
+    ]
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 150,
+     "text": "2024 年，他拿了诺贝尔物理学奖"
+    }
+   ]
+  },
+  {
+   "id": "photo-full",
+   "name": "整幅图卡",
+   "group": "图文",
+   "desc": "一张大图卡居中，左上角标签，可加紫色框选 / 胶囊标注。",
+   "dur": 120,
+   "scene": {
+    "type": "photo",
+    "bg": "dark",
+    "img": "gtx580",
+    "ratio": 0.474,
+    "caption": "GeForce GTX 580 · 2010",
+    "marks": [
+     {
+      "type": "circle",
+      "x": 0.62,
+      "y": 0.42,
+      "rx": 0.2,
+      "ry": 0.16,
+      "atF": 30
+     },
+     {
+      "type": "stamp",
+      "text": "冠军",
+      "x": 0.22,
+      "y": 0.28,
+      "atF": 60
+     }
+    ]
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 120,
+     "text": "用的就是两块 GTX 580"
+    }
+   ]
+  },
+  {
+   "id": "number-img",
+   "name": "大数字 · 配图",
+   "group": "数据",
+   "desc": "左图卡 + 右侧巨型数字滚动砸出，深色模糊底。",
+   "dur": 120,
+   "scene": {
+    "type": "number",
+    "tab": 0,
+    "img": "gtx580chip",
+    "caption": "GTX 580 · GF110",
+    "label": "GTX 580 当年发售价",
+    "prefix": "$",
+    "value": 499,
+    "atF": 30,
+    "sub": "2010-11 · 一块普通的高端游戏卡"
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 120,
+     "text": "当年的发售价，499 美元一块"
+    }
+   ]
+  },
+  {
+   "id": "number",
+   "name": "大数字 · 居中",
+   "group": "数据",
+   "desc": "居中巨型浅紫数字；text 型数字会先淡淡占位。",
+   "dur": 100,
+   "scene": {
+    "type": "number",
+    "tab": 2,
+    "blur": "gtx580",
+    "label": "两块 GTX 580 · 训练时间",
+    "text": "5-6",
+    "suffix": "天",
+    "atF": 40,
+    "sub": "5–6 DAYS · 论文原文"
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 100,
+     "text": "训练了五到六天"
+    }
+   ]
+  },
+  {
+   "id": "sheet",
+   "name": "小票清单卡",
+   "group": "数据",
+   "desc": "白卡逐行出现，最后合计砸出。成本、参数、配置类信息。",
+   "dur": 160,
+   "scene": {
+    "type": "sheet",
+    "tab": 2,
+    "title": "AlexNet 训练清单",
+    "sub": "Krizhevsky et al. 2012 · 论文原文",
+    "rows": [
+     {
+      "k": "参数",
+      "sub": "parameters",
+      "v": "6000 万",
+      "atF": 14
+     },
+     {
+      "k": "训练图",
+      "sub": "ImageNet train set",
+      "v": "120 万张",
+      "atF": 44
+     },
+     {
+      "k": "单卡显存",
+      "sub": "GTX 580 3GB",
+      "v": "3 GB",
+      "atF": 74
+     }
+    ],
+    "total": {
+     "k": "一块卡放得下吗",
+     "v": "装不下",
+     "atF": 110
+    }
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 160,
+     "text": "可一块卡只有 3GB 显存，装不下"
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "name": "柱状图卡",
+   "group": "数据",
+   "desc": "深色图表卡，柱子按关键词长出来，冠军浅紫，右上角紫色结论胶囊。",
+   "dur": 150,
+   "scene": {
+    "type": "compare",
+    "tab": 0,
+    "blur": "gtx580",
+    "kicker": "ILSVRC 2012 · TOP-5 ERROR",
+    "title": "看图识物大赛 错误率",
+    "note": "1000 类物体 · 越低越好",
+    "items": [
+     {
+      "label": "第二名",
+      "value": 26.2,
+      "suffix": "%",
+      "atF": 14,
+      "badge": "传统方法"
+     },
+     {
+      "label": "冠军",
+      "value": 15.3,
+      "suffix": "%",
+      "win": true,
+      "badge": "AlexNet",
+      "atF": 54
+     }
+    ],
+    "delta": {
+     "text": "领先近 11 个百分点",
+     "atF": 100
+    }
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 150,
+     "text": "冠军只有 15.3%"
+    }
+   ]
+  },
+  {
+   "id": "cores",
+   "name": "少数大块 vs 成百上千小块",
+   "group": "对比",
+   "desc": "两张深色卡：左边几个大方块逐个亮（串行），右边几百个小格子一起亮（并行）。镜头左右摇。",
+   "dur": 150,
+   "scene": {
+    "type": "cores",
+    "tab": 1,
+    "left": {
+     "label": "CPU",
+     "count": 6,
+     "sub": "同年高端 i7-980X",
+     "atF": 10,
+     "tag": "FEW BIG CORES"
+    },
+    "right": {
+     "label": "显卡 GTX 580",
+     "count": 512,
+     "sub": "每个核心只做简单运算",
+     "atF": 70,
+     "tag": "MANY SMALL CORES"
+    }
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 150,
+     "text": "显卡像几百个小学生"
+    }
+   ]
+  },
+  {
+   "id": "twin",
+   "name": "双窗口 → 同一种活",
+   "group": "对比",
+   "desc": "两个 Mac 窗口，各算一件事，最后白色胶囊印章揭示本质相同。",
+   "dur": 180,
+   "scene": {
+    "type": "twin",
+    "tab": 1,
+    "left": {
+     "label": "打游戏",
+     "file": "render.frag · 每个像素算颜色",
+     "eq": "颜色 = 光照 × 材质 + …",
+     "atF": 10
+    },
+    "right": {
+     "label": "训练 AI",
+     "file": "train.py · 每个参数做乘加",
+     "eq": "输出 = 输入 × 权重 + …",
+     "atF": 70
+    },
+    "stamp": {
+     "text": "同一种活儿",
+     "atF": 140
+    }
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 180,
+     "text": "活儿的形状，一模一样"
+    }
+   ]
+  },
+  {
+   "id": "split",
+   "name": "图劈两半",
+   "group": "图文",
+   "desc": "白底大图卡从中间劈开，两半各贴标签。",
+   "dur": 110,
+   "scene": {
+    "type": "split",
+    "tab": 2,
+    "img": "alexnet",
+    "kicker": "论文原图 · FIG.2",
+    "title": "劈成{两半}，一卡一半",
+    "note": "上下两路，各占一块 GPU",
+    "labels": [
+     "GPU 1",
+     "GPU 2"
+    ],
+    "atF": 40
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 110,
+     "text": "他们就把网络劈成两半"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "name": "打勾回顾 + 点题",
+   "group": "结尾",
+   "desc": "白卡三条清单，说到哪条亮哪条并打勾，最后点题句。",
+   "dur": 170,
+   "scene": {
+    "type": "end",
+    "kicker": "三句话记住",
+    "items": [
+     {
+      "text": "CPU：少数{全能的大核}",
+      "atF": 14
+     },
+     {
+      "text": "显卡：{成百上千个小核}一起算",
+      "atF": 50
+     },
+     {
+      "text": "AI 训练 = 海量{乘法加法}",
+      "atF": 86
+     }
+    ],
+    "line": {
+     "text": "你手里打游戏的卡，干的是{同一种活儿}",
+     "atF": 120
+    }
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 170,
+     "text": "下次你打游戏的时候"
+    }
+   ]
+  },
+  {
+   "id": "grid",
+   "name": "图片宫格",
+   "group": "图文",
+   "desc": "多张真实图片按格子逐张弹入，每张左下角一个标签胶囊。讲“有很多种类/很多例子”时用。",
+   "dur": 120,
+   "scene": {
+    "type": "grid",
+    "kicker": "IMAGENET · 1000 类物体",
+    "title": "看图{识物}",
+    "atF": 6,
+    "step": 3,
+    "items": [
+     {
+      "img": "o_cat",
+      "label": "猫"
+     },
+     {
+      "img": "o_dog",
+      "label": "金毛犬"
+     },
+     {
+      "img": "o_mush",
+      "label": "毒蝇伞"
+     },
+     {
+      "img": "o_straw",
+      "label": "草莓"
+     },
+     {
+      "img": "o_sun",
+      "label": "向日葵"
+     },
+     {
+      "img": "o_bus",
+      "label": "校车"
+     },
+     {
+      "img": "o_guitar",
+      "label": "吉他"
+     },
+     {
+      "img": "o_cup",
+      "label": "咖啡杯"
+     }
+    ],
+    "note": "训练集约 120 万张图"
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 120,
+     "text": "那是一场看图识物的比赛"
+    }
+   ]
+  },
+  {
+   "id": "days",
+   "name": "天数进度条",
+   "group": "数据",
+   "desc": "分段进度条按天填满，右上角大数字跟着走，结束时变浅紫弹一下；下方设备胶囊在跑时呼吸闪烁。讲“花了多久”用。",
+   "dur": 150,
+   "scene": {
+    "type": "days",
+    "tab": 2,
+    "blur": "gtx580",
+    "kicker": "TRAINING · 论文原文",
+    "title": "两块 GTX 580，日夜不停",
+    "days": 6,
+    "text": "5-6",
+    "atF": 6,
+    "done": {
+     "atF": 110
+    }
+   },
+   "captions": [
+    {
+     "from": 6,
+     "to": 150,
+     "text": "在两块游戏卡上，训练了五到六天"
+    }
+   ]
+  },
+  {
+   "id": "photo-cross",
+   "name": "整图 + 红叉否定",
+   "group": "图文",
+   "desc": "整张大图，说到关键词时打红叉 + 一句否定标签。“不是 A，是 B”的前半句用，后面接 cuts 切到 B。",
+   "dur": 90,
+   "scene": {
+    "type": "photo",
+    "bg": "dark",
+    "tab": 0,
+    "img": "kcomp",
+    "ratio": 0.392,
+    "caption": "2011 年世界最快 · 京（纯 CPU）",
+    "marks": [
+     {
+      "type": "cross",
+      "text": "冠军没用这个",
+      "atF": 20
+     }
+    ]
+   },
+   "captions": [
+    {
+     "from": 4,
+     "to": 90,
+     "text": "冠军没用超级计算机"
+    }
+   ]
+  },
+  {
+   "id": "photo-video",
+   "name": "视频卡",
+   "group": "图文",
+   "desc": "photo 写 video: 素材key 就放一段视频（assets 里用 clip 截取），可叠 label 标注。",
+   "dur": 120,
+   "scene": {
+    "type": "photo",
+    "bg": "dark",
+    "tab": 1,
+    "img": "v_game",
+    "video": "v_game",
+    "ratio": 0.5625,
+    "caption": "实时 3D 游戏画面",
+    "marks": [
+     {
+      "type": "label",
+      "text": "每一帧 ≈ 200 万像素",
+      "x": 0.5,
+      "y": 0.5,
+      "atF": 20
+     }
+    ]
+   },
+   "captions": [
+    {
+     "from": 4,
+     "to": 120,
+     "text": "打游戏，是给几百万个像素，同时算颜色"
+    }
+   ]
+  },
+  {
+   "id": "title-video",
+   "name": "视频底章节卡",
+   "group": "开场",
+   "desc": "title 写 video: 素材key，压暗的视频垫底 + 大字，适合片尾回扣。",
+   "dur": 120,
+   "scene": {
+    "type": "title",
+    "video": "v_build",
+    "kicker": "下次打游戏的时候",
+    "title": "手里这块卡",
+    "sub": "干的是同一种活儿",
+    "atF": 10
+   },
+   "captions": [
+    {
+     "from": 4,
+     "to": 120,
+     "text": "下次你打游戏的时候，手里那块卡"
+    }
+   ]
+  }
+ ]
+}

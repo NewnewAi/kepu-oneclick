@@ -1,0 +1,23 @@
+{
+  "name": "kepu-oneclick-engine",
+  "private": true,
+  "version": "0.2.0",
+  "description": "一键科普视频引擎：读 public/timeline.json 渲染整片",
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "platform": "node ../platform/server.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.537",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.537",
+    "@remotion/player": "4.0.537",
+    "@remotion/renderer": "4.0.537"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3",
+    "esbuild": "0.28.1"
+  }
+}

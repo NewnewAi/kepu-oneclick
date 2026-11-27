@@ -1,0 +1,535 @@
+{
+ "title": "游戏显卡为什么能跑 AI",
+ "style": "studio",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "voice": {
+  "name": "zh-CN-YunxiNeural",
+  "rate": "+12%"
+ },
+ "bgm": {
+  "lib": "auto",
+  "mood": "tech",
+  "volume": 0.13,
+  "duck": 0.5
+ },
+ "tail": 2.0,
+ "assets": {
+  "gtx580": {
+   "commons": "File:EVGAGeforceGTX580.jpg"
+  },
+  "gtx580chip": {
+   "commons": "File:NVIDIA@40nm@Fermi@GF110@GeForce GTX 580@UA10B338 1041A1 N2Y540.000 GF110-375-A1 DSC04152 (27576804994).jpg"
+  },
+  "alexnet": {
+   "commons": "File:AlexNet Original block diagram.svg"
+  },
+  "hinton": {
+   "commons": "File:Geoffrey Hinton at the 2024 Nobel Lectures.jpg"
+  },
+  "kcomp": {
+   "commons": "File:K computer S0071267.JPG"
+  },
+  "o_cat": {
+   "commons": "File:Felis catus-cat on snow.jpg"
+  },
+  "o_dog": {
+   "commons": "File:Dülmen, Hausdülmen, Golden Retriever -- 2022 -- 5945.jpg"
+  },
+  "o_mush": {
+   "commons": "File:Fly Agaric mushroom 04.jpg"
+  },
+  "o_straw": {
+   "commons": "File:Still life with strawberries in a crystal bowl.jpg"
+  },
+  "o_sun": {
+   "commons": "File:Sunflower head 2015 G1.jpg"
+  },
+  "o_bus": {
+   "commons": "File:Superior IHC Loadstar school bus in Rodeberg (Be) (2).jpg"
+  },
+  "o_guitar": {
+   "commons": "File:Man playing an acoustic brazilian guitar (Violão) on Marco Zero Square, Refice, Pernambuco, Brazil.jpg"
+  },
+  "o_cup": {
+   "commons": "File:Gray espresso cup with amaretto.jpg"
+  },
+  "v_game": {
+   "clip": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c6/Red_Eclipse_1%2C5_Gameplay_2.webm/Red_Eclipse_1%2C5_Gameplay_2.webm.720p.vp9.webm",
+   "ss": 14,
+   "t": 7,
+   "title": "Red Eclipse 1.5 gameplay",
+   "credit": {
+    "author": "Premitre",
+    "license": "CC BY 3.0",
+    "src": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_Eclipse_1,5_Gameplay_2.webm"
+   }
+  },
+  "v_build": {
+   "clip": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cd/I9-14900K_-_ASUS_ROG_STRIX_RTX4090_24G_-_PHANTEKS_NV7_-_TERRESTRIAL_BUILD_-_INVADERPC.webm/I9-14900K_-_ASUS_ROG_STRIX_RTX4090_24G_-_PHANTEKS_NV7_-_TERRESTRIAL_BUILD_-_INVADERPC.webm.1080p.vp9.webm",
+   "ss": 66,
+   "t": 8,
+   "title": "RTX4090 build",
+   "credit": {
+    "author": "INVADER PC",
+    "license": "CC BY 3.0",
+    "src": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:I9-14900K_-_ASUS_ROG_STRIX_RTX4090_24G_-_PHANTEKS_NV7_-_TERRESTRIAL_BUILD_-_INVADERPC.webm"
+   }
+  }
+ },
+ "beats": [
+  {
+   "say": "2012年，两块打游戏用的显卡，赢下了一场AI大赛。",
+   "hl": [
+    "打游戏用的显卡"
+   ],
+   "scene": {
+    "type": "hero",
+    "kicker": "2012 年 · 一场 {AI 大赛} 的冠军",
+    "title": "{2} 块游戏显卡",
+    "at": "两块",
+    "wall": [
+     "gtx580",
+     "gtx580chip",
+     "alexnet",
+     "hinton",
+     "o_cat",
+     "o_mush"
+    ],
+    "tiles": [
+     "15.3%",
+     "GTX 580",
+     "ImageNet",
+     "AlexNet",
+     "2012",
+     "$499"
+    ],
+    "badge": {
+     "text": "ImageNet 2012 冠军",
+     "at": "赢下"
+    }
+   }
+  },
+  {
+   "say": "那是一场看图识物的比赛，第二名的错误率是26.2%。",
+   "hl": [
+    "26.2%"
+   ],
+   "scene": {
+    "type": "grid",
+    "kicker": "IMAGENET · 1000 类物体",
+    "title": "看图{识物}",
+    "at": "看图",
+    "step": 3,
+    "items": [
+     {
+      "img": "o_cat",
+      "label": "猫"
+     },
+     {
+      "img": "o_dog",
+      "label": "金毛犬"
+     },
+     {
+      "img": "o_mush",
+      "label": "毒蝇伞"
+     },
+     {
+      "img": "o_straw",
+      "label": "草莓"
+     },
+     {
+      "img": "o_sun",
+      "label": "向日葵"
+     },
+     {
+      "img": "o_bus",
+      "label": "校车"
+     },
+     {
+      "img": "o_guitar",
+      "label": "吉他"
+     },
+     {
+      "img": "o_cup",
+      "label": "咖啡杯"
+     }
+    ],
+    "note": "训练集约 120 万张图"
+   },
+   "cuts": [
+    {
+     "at": "第二名",
+     "scene": {
+      "type": "compare",
+      "tab": 0,
+      "blur": "gtx580",
+      "kicker": "ILSVRC 2012 · TOP-5 ERROR",
+      "title": "看图识物大赛 错误率",
+      "note": "1000 类物体 · 越低越好",
+      "items": [
+       {
+        "label": "第二名",
+        "value": 26.2,
+        "suffix": "%",
+        "at": "26.2%",
+        "badge": "传统方法"
+       },
+       {
+        "label": "冠军",
+        "value": 15.3,
+        "suffix": "%",
+        "win": true,
+        "badge": "AlexNet",
+        "at": "15.3%"
+       }
+      ],
+      "delta": {
+       "text": "领先近 11 个百分点",
+       "at": "领先"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "say": "冠军只有15.3%，领先了将近11个百分点。",
+   "hl": [
+    "15.3%"
+   ]
+  },
+  {
+   "say": "冠军没用超级计算机，用的就是两块GTX 580，",
+   "scene": {
+    "type": "photo",
+    "bg": "dark",
+    "tab": 0,
+    "img": "kcomp",
+    "ratio": 0.392,
+    "caption": "2011 年世界最快 · 京（纯 CPU）",
+    "marks": [
+     {
+      "type": "cross",
+      "text": "冠军没用这个",
+      "at": "没用"
+     }
+    ]
+   },
+   "cuts": [
+    {
+     "at": "两块",
+     "scene": {
+      "type": "photo",
+      "bg": "dark",
+      "tab": 0,
+      "img": "gtx580",
+      "ratio": 0.474,
+      "caption": "GeForce GTX 580 · 2010",
+      "marks": [
+       {
+        "type": "stamp",
+        "text": "× 2 块",
+        "x": 0.22,
+        "y": 0.3,
+        "at": "两块"
+       },
+       {
+        "type": "circle",
+        "x": 0.62,
+        "y": 0.42,
+        "rx": 0.2,
+        "ry": 0.16,
+        "at": "GTX"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "当年的发售价，499美元一块。",
+   "scene": {
+    "type": "number",
+    "tab": 0,
+    "img": "gtx580chip",
+    "caption": "GTX 580 · GF110",
+    "label": "GTX 580 当年发售价",
+    "prefix": "$",
+    "value": 499,
+    "at": "499",
+    "sub": "2010-11 · 一块普通的高端游戏卡"
+   }
+  },
+  {
+   "say": "一块游戏卡，凭什么？",
+   "scene": {
+    "type": "title",
+    "blur": "gtx580chip",
+    "kicker": "QUESTION 01",
+    "title": "游戏卡，{凭什么}？"
+   }
+  },
+  {
+   "say": "CPU像几位大学教授，什么难题都能解，可人就那么几个。",
+   "scene": {
+    "type": "cores",
+    "tab": 1,
+    "left": {
+     "label": "CPU",
+     "count": 6,
+     "sub": "同年高端 i7-980X",
+     "at": "CPU",
+     "tag": "FEW BIG CORES",
+     "hint": {
+      "text": "几位教授",
+      "at": "大学教授"
+     }
+    },
+    "right": {
+     "label": "显卡 GTX 580",
+     "count": 512,
+     "sub": "每个核心只做简单运算",
+     "at": "几百个",
+     "tag": "MANY SMALL CORES",
+     "hint": {
+      "text": "几百个小学生",
+      "at": "小学生"
+     }
+    }
+   }
+  },
+  {
+   "say": "显卡像几百个小学生，只会加减乘除，但能一起开算。",
+   "hl": [
+    "一起开算"
+   ]
+  },
+  {
+   "say": "打游戏，是给几百万个像素，同时算颜色。",
+   "scene": {
+    "type": "photo",
+    "bg": "dark",
+    "tab": 1,
+    "img": "v_game",
+    "video": "v_game",
+    "ratio": 0.5625,
+    "caption": "实时 3D 游戏画面",
+    "marks": [
+     {
+      "type": "label",
+      "text": "每一帧 ≈ 200 万像素",
+      "x": 0.5,
+      "y": 0.5,
+      "at": "几百万"
+     }
+    ]
+   },
+   "cuts": [
+    {
+     "at": "同时",
+     "scene": {
+      "type": "twin",
+      "tab": 1,
+      "left": {
+       "label": "打游戏",
+       "file": "render.frag · 每个像素算颜色",
+       "eq": "颜色 = 光照 × 材质 + …",
+       "at": "同时"
+      },
+      "right": {
+       "label": "训练 AI",
+       "file": "train.py · 每个参数做乘加",
+       "eq": "输出 = 输入 × 权重 + …",
+       "at": "训练AI"
+      },
+      "stamp": {
+       "text": "同一种活儿",
+       "at": "一模一样"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "say": "训练AI，是把几千万个数，反复做乘法和加法。"
+  },
+  {
+   "say": "活儿的形状，一模一样。",
+   "hl": [
+    "一模一样"
+   ]
+  },
+  {
+   "say": "AlexNet有6000万个参数，要看120万张图。",
+   "scene": {
+    "type": "sheet",
+    "tab": 2,
+    "title": "AlexNet 训练清单",
+    "sub": "Krizhevsky et al. 2012 · 论文原文",
+    "rows": [
+     {
+      "k": "参数",
+      "sub": "parameters",
+      "v": "6000 万",
+      "at": "6000万"
+     },
+     {
+      "k": "训练图",
+      "sub": "ImageNet train set",
+      "v": "120 万张",
+      "at": "120万"
+     },
+     {
+      "k": "单卡显存",
+      "sub": "GTX 580 3GB",
+      "v": "3 GB",
+      "at": "3GB"
+     }
+    ],
+    "total": {
+     "k": "一块卡放得下吗",
+     "v": "装不下",
+     "at": "装不下"
+    }
+   }
+  },
+  {
+   "say": "可一块卡只有3GB显存，装不下。"
+  },
+  {
+   "say": "他们就把网络劈成两半，一块卡跑一半。",
+   "hl": [
+    "劈成两半"
+   ],
+   "scene": {
+    "type": "split",
+    "tab": 2,
+    "img": "alexnet",
+    "kicker": "论文原图 · FIG.2",
+    "title": "劈成{两半}，一卡一半",
+    "note": "上下两路，各占一块 GPU",
+    "labels": [
+     "GPU 1",
+     "GPU 2"
+    ],
+    "at": "劈成两半"
+   }
+  },
+  {
+   "say": "就这样，在两块游戏卡上，训练了五到六天。",
+   "scene": {
+    "type": "days",
+    "tab": 2,
+    "blur": "gtx580",
+    "kicker": "TRAINING · 论文原文",
+    "title": "两块 GTX 580，日夜不停",
+    "days": 6,
+    "text": "5-6",
+    "at": "两块",
+    "done": {
+     "at": "五到六天"
+    }
+   }
+  },
+  {
+   "say": "论文的作者之一，是导师辛顿。",
+   "scene": {
+    "type": "photo",
+    "tab": 3,
+    "img": "hinton",
+    "ratio": 0.62,
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "kicker": "AlexNet 论文作者之一",
+    "name": "Geoffrey Hinton",
+    "title": "导师 杰弗里·辛顿\n{2024 年诺贝尔物理学奖}",
+    "note": "右图：2024 诺贝尔讲座",
+    "at": "辛顿",
+    "caption": "Nobel Lectures 2024",
+    "marks": [
+     {
+      "type": "stamp",
+      "text": "诺贝尔奖",
+      "x": 0.7,
+      "y": 0.8,
+      "at": "诺贝尔"
+     }
+    ]
+   }
+  },
+  {
+   "say": "2024年，他拿了诺贝尔物理学奖。",
+   "hl": [
+    "诺贝尔物理学奖"
+   ]
+  },
+  {
+   "say": "所以，显卡能跑AI，不是巧合：",
+   "scene": {
+    "type": "title",
+    "blur": "gtx580",
+    "kicker": "所以",
+    "title": "显卡能跑 AI，不是{巧合}",
+    "at": "所以",
+    "size": 150
+   }
+  },
+  {
+   "say": "CPU是少数全能的大核，显卡是成百上千个小核一起算，",
+   "scene": {
+    "type": "end",
+    "kicker": "三句话记住",
+    "items": [
+     {
+      "text": "CPU：少数{全能的大核}",
+      "at": "大核"
+     },
+     {
+      "text": "显卡：{成百上千个小核}一起算",
+      "at": "一起算"
+     },
+     {
+      "text": "AI 训练 = 海量{乘法加法}",
+      "at": "乘法加法"
+     }
+    ]
+   }
+  },
+  {
+   "say": "而AI训练，恰好就是海量的乘法加法。"
+  },
+  {
+   "say": "下次你打游戏的时候，手里那块卡，干的是同一种活儿。",
+   "scene": {
+    "type": "title",
+    "video": "v_build",
+    "kicker": "下次打游戏的时候",
+    "title": "手里这块卡",
+    "sub": "干的是同一种活儿",
+    "at": "手里"
+   }
+  }
+ ],
+ "sources": [
+  "Krizhevsky, Sutskever, Hinton. ImageNet Classification with Deep Convolutional Neural Networks. NeurIPS 2012",
+  "TechPowerUp GPU Database: GeForce GTX 580（512 CUDA 核心，2010-11-09，$499）",
+  "NobelPrize.org: The Nobel Prize in Physics 2024"
+ ],
+ "brand": {
+  "text": "大犇牛",
+  "tag": "AI"
+ },
+ "tabs": [
+  "比赛",
+  "原理",
+  "训练",
+  "作者"
+ ]
+}

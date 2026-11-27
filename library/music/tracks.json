@@ -1,0 +1,71 @@
+{
+ "note": "曲库：全部 CC0，来自 Wikimedia Commons。auto 按 mood 取第一首。安装时下载：python scripts/setup_assets.py music",
+ "tracks": [
+  {
+   "id": "lfm-one-cool-minute",
+   "title": "One Cool Minute",
+   "artist": "Loyalty Freak Music",
+   "license": "CC0",
+   "mood": [
+    "tech"
+   ],
+   "bpm": 117,
+   "offset": 0,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Loyalty_Freak_Music_-_02_-_One_Cool_Minute.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loyalty_Freak_Music_-_02_-_One_Cool_Minute.ogg"
+  },
+  {
+   "id": "lfm-coexistenz",
+   "title": "Coexistenz",
+   "artist": "Loyalty Freak Music",
+   "license": "CC0",
+   "mood": [
+    "tech"
+   ],
+   "bpm": 99,
+   "offset": 0,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Loyalty_Freak_Music_-_01_-_Coexistenz.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loyalty_Freak_Music_-_01_-_Coexistenz.ogg"
+  },
+  {
+   "id": "komiku-obscur-technology",
+   "title": "Ambiant Obscur Technology",
+   "artist": "Komiku",
+   "license": "CC0",
+   "mood": [
+    "calm",
+    "tech"
+   ],
+   "bpm": 92,
+   "offset": 0,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Komiku_-_18_-_Ambiant_Obscur_Technology.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Komiku_-_18_-_Ambiant_Obscur_Technology.ogg"
+  },
+  {
+   "id": "komiku-hope",
+   "title": "Ambiant Hope",
+   "artist": "Komiku",
+   "license": "CC0",
+   "mood": [
+    "calm"
+   ],
+   "bpm": 99,
+   "offset": 0,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Komiku_-_10_-_Ambiant_Hope.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Komiku_-_10_-_Ambiant_Hope.ogg"
+  },
+  {
+   "id": "lfm-high-technologic",
+   "title": "High Technologic Beat Explosion",
+   "artist": "Loyalty Freak Music",
+   "license": "CC0",
+   "mood": [
+    "upbeat"
+   ],
+   "bpm": 92,
+   "offset": 25,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Loyalty_Freak_Music_-_02_-_High_Technologic_Beat_Explosion.ogg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loyalty_Freak_Music_-_02_-_High_Technologic_Beat_Explosion.ogg"
+  }
+ ]
+}
